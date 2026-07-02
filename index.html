@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Babe Cai ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<audio id="music" loop>
+    <source src="All.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SLIDE 1 -->
+
+<section class="slide active" id="slide1">
+
+<div class="overlay"></div>
+
+<div class="glass pin-box">
+
+<h1>Babe Cai ❤️</h1>
+
+<p>
+Ada sesuatu yang Kael buat khusus untuk kamu...
+</p>
+
+<input
+type="password"
+id="pin"
+placeholder="Masukkan PIN"
+>
+
+<button onclick="checkPin()">
+Buka 💖
+</button>
+
+<p id="error"></p>
+
+</div>
+
+</section>
+
+<!-- SLIDE 2 -->
+
+<section class="slide" id="slide2">
+
+<div class="container">
+
+<div class="photo">
+
+<img src="aku.jpg">
+
+</div>
+
+<div class="glass text-box">
+
+<h2>Kael 💐</h2>
+
+<p>
+
+Hai Sayang,
+
+Aku mungkin bukan orang yang selalu tahu cara merangkai kata-kata yang sempurna. Kadang aku lebih sering menunjukkan rasa peduli lewat hal-hal kecil daripada lewat kalimat panjang. Tapi ada satu hal yang selalu pasti: aku bersyukur karena bisa mengenal kamu.
+
+Namaku Kael, dan di balik senyum yang kamu lihat di foto ini, ada seseorang yang selalu berusaha menjadi lebih baik setiap hari.
+
+You make my ordinary days feel special.
+
+Terima kasih sudah hadir di hidupku, mendengarkan ceritaku, tertawa bersamaku, dan tetap bertahan di saat keadaan tidak selalu mudah.
+
+Aku tidak tahu apa yang akan terjadi di masa depan, tapi untuk hari ini, besok, dan selama aku masih bisa, aku akan tetap memilih kamu.
+
+With love,
+Kael 💐
+
+</p>
+
+<button onclick="nextSlide(3)">
+Lanjut ❤️
+</button>
+
+</div>
+
+</div>
+
+</section>
+<!-- SLIDE 3 -->
+
+<section class="slide" id="slide3">
+
+<div class="container reverse">
+
+<div class="photo">
+
+<img src="dia.jpg">
+
+</div>
+
+<div class="glass text-box">
+
+<h2>To My Babe 🤍</h2>
+
+<p>
+
+Ini kamu.
+
+Orang yang tanpa sadar berhasil membuat hariku lebih berwarna. Orang yang bisa membuat aku senyum hanya karena melihat notif darimu muncul di layar. Dan orang yang selalu punya tempat spesial di hati aku.
+
+Kadang aku masih heran bagaimana aku bisa seberuntung ini mengenal seseorang seperti kamu.
+
+Kamu punya cara tersendiri untuk membuat semuanya terasa lebih ringan, lebih hangat, dan lebih berarti.
+
+Babe, mungkin aku tidak selalu pandai mengungkapkan semuanya dengan kata-kata.
+
+Tapi percayalah, setiap perhatian kecilmu, setiap tawa yang kita bagi, dan setiap momen yang kita lewati bersama selalu aku simpan baik-baik.
+
+You're one of the best things that ever happened to me.
+
+Tetaplah jadi dirimu yang sekarang.
+
+Karena versi dirimu yang sekarang adalah alasan aku jatuh hati setiap hari.
+
+Thank you for being my safe place, my happiness, and my favorite person.
+
+I love you, Babe. 🤍
+
+— Kael
+
+</p>
+
+<button onclick="nextSlide(4)">
+Main Game 💖
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 4 -->
+
+<section class="slide" id="slide4">
+
+<div class="glass game-box">
+
+<h1>💖 Tangkap Hati Babe 💖</h1>
+
+<p>
+Klik hati yang muncul 10 kali untuk membuka surat dari Kael
+</p>
+
+<div id="gameArea">
+
+<button id="loveTarget">
+💖
+</button>
+
+</div>
+
+<div id="score">
+0 / 10
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 5 -->
+
+<section class="slide" id="slide5">
+
+<div class="glass letter-box">
+
+<img src="kita.jpg" class="letter-photo">
+
+<h1>Untuk Babe 🤍</h1>
+
+<div class="letter-content">
+
+<p>
+
+babeee 🤍
+
+kalau nanti kamu baca ini, aku cuma mau bilang makasih ya karena udah hadir di hidup aku.
+
+mungkin aku ga selalu ada setiap detik buat nemenin kamu, tapi percayalah, aku selalu peduli sama kamu.
+
+jangan lupa makan yang teratur.
+
+kalau lagi sibuk, tetap sempetin istirahat.
+
+kalau lagi sedih, jangan dipendem sendiri.
+
+kalau ada apa-apa, cerita aja ke aku ya.
+
+aku tau kamu kuat, tapi bukan berarti kamu harus ngadepin semuanya sendirian.
+
+dan satu lagi, jangan terlalu keras sama diri sendiri.
+
+kamu udah berusaha sejauh ini dan itu hebat.
+
+aku bangga sama kamu, bahkan di hari-hari ketika kamu merasa ga cukup baik.
+
+please take care of yourself for me, okay?
+
+aku pengen lihat kamu sehat, bahagia, banyak senyum, dan bisa menjalani hari-harimu dengan tenang.
+
+terima kasih udah jadi babe yang paling aku sayang.
+
+semoga hari-hari kamu selalu dipenuhi hal baik.
+
+dan kalau ternyata harinya berat, semoga kamu ingat kalau ada aku yang selalu dukung kamu dari sini.
+
+i love you, babe.
+
+more than yesterday, less than tomorrow. 🤍
+
+— kael
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
